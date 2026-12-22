@@ -1,0 +1,41 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models and generated output
+*.pkl
+*.joblib
+outputs/
+logs/
+*.log
+
+# Database dumps and local data
+*.sql.bak
+*.dump
+pgdata/
+
+# Power BI temp/cache files
+*.pbi
+.pbi/
+*.pbix.bak
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
